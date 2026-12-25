@@ -6,25 +6,26 @@ icon: snap/gui/git-cliff.png
 summary: Generate changelogs from your Git history
 description: |
   git-cliff generates changelogs from the Git history of a project. It
-  understands conventional commits and other commit formats, and the
-  output is fully customizable with templates.
+  understands conventional commits and other commit formats, and the output is
+  fully customizable with templates.
 
-  **Examples**
+  **Getting started**
 
-     git cliff --init
-     git cliff -o CHANGELOG.md
-     git cliff --unreleased --bump
-     git cliff --latest --strip header
+  Run it in a Git repository. The first command creates a configuration file:
 
-  **File access**
+     git-cliff --init
+     git-cliff -o CHANGELOG.md
+     git-cliff --unreleased --bump
+     git-cliff --latest --strip header
 
-  git-cliff can use repositories in your home directory. To also use USB
-  drives and other removable media (/media, /mnt), run:
+  **Settings**
 
-     sudo snap connect git-cliff:removable-media
-
-  The global config file is
+  The global configuration file is
   ~/snap/git-cliff/current/.config/git-cliff/cliff.toml.
+
+  **Access**
+
+  git-cliff can use repositories in your home directory.
 license: MIT OR Apache-2.0
 grade: stable
 confinement: strict
